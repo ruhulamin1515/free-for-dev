@@ -1,16 +1,27 @@
-# free-for-dev
-Developers and Open Source authors now have a massive amount of services offering free tiers, but it can be hard to find them all in order to make informed decisions.
+<div align="center">
 
-This is list of software (SaaS, PaaS, IaaS, etc.) and other offerings that have free tiers for developers.
+# 🆓 Free for Developers
+
+**A curated list of software and services with free tiers for developers.**
+
+[![Awesome List](https://img.shields.io/badge/Awesome-List-ff69b4.svg)](https://github.com/sindresorhus/awesome)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/ruhulamin1515/free-for-dev/pulls)
+
+</div>
+
+> Developers and Open Source authors now have a massive amount of services offering free tiers, but it can be hard to find them all in order to make informed decisions.
+>
+> This is a list of software (SaaS, PaaS, IaaS, etc.) and other offerings that have free tiers for developers.
 
 The scope of this particular list is limited to things infrastructure developers (System Administrator, DevOps Practitioners, etc.) are likely to find useful. We love all the free services out there, but it would be good to keep it on topic. It's a bit of a grey line at times so this is a bit opinionated; do not be offended if I do not accept your contribution.
 
 You can help by sending Pull Requests to add more services. Once I have a good set of links in this README file, I'll look into a better layout for the information and links (help with that is appreciated too).
 
-*NOTE:* This list is only for as-a-Service offerings, not for self hosted software.
+> **NOTE:** This list is only for as-a-Service offerings, not for self-hosted software.
 
-Table of Contents
-=================
+---
+
+## Table of Contents
 
    * [Source Code Repos](#source-code-repos)
    * [Tools for Teams and Collaboration](#tools-for-teams-and-collaboration)
@@ -47,7 +58,13 @@ Table of Contents
    * [Vagrant Related](#vagrant-related)
    * [Miscellaneous](#miscellaneous)
    * [APIs, Data and ML](#apis-data-and-ml)
+   * [AI Tools](#ai-tools)
+      * [Text to Speech](#text-to-speech)
+      * [Text to Video](#text-to-video)
+      * [Text to Image](#text-to-image)
    * [Other Free Resources](#other-free-resources)
+
+---
 
 ## Source Code Repos
 
@@ -63,6 +80,8 @@ Table of Contents
   * [codebasehq.com](https://www.codebasehq.com/) — One free project with 100 MB space and 2 users
   * [NotABug](https://notabug.org) - NotABug.org is a free-software code collaboration platform for freely licensed projects, Git based
   * [Deveo](https://deveo.com/) - [free](https://deveo.com/pricing/) cloud and  Git, Mercurial, or SVN repositories.
+
+---
 
 ## Tools for Teams and Collaboration
 
@@ -91,6 +110,8 @@ Table of Contents
   * [filehero.io](https://filehero.io/) — Make it easy to access your company's file storage from a corporate download page. Free for 5 concurrent downloads
   * [wistia.com](http://wistia.com/) — Video hosting with viewer analytics, HD video delivery and marketing tools to help understand your visitors, 25 videos and Wistia branded player
   * [cnverg.com](http://cnverg.com/) — Real-time shared visual workspace, whiteboard, GitHub integration. Free 5 GB, 5 spaces and 5 collaborators, no GitHub repos
+
+---
 
 ## Code Quality
 
@@ -125,11 +146,15 @@ Table of Contents
   * [reviewable.io](https://reviewable.io/) — Code review for GitHub repositories, free for public or personal repos
   * [sonarqube.com](https://sonarqube.com) — Automated source code analysis for Java, JavaScript, C/C++, C#, VB.NET, PHP, Objective-C, Swift, Python, Groovy and even more languages, free for Open Source
 
+---
+
 ## Code Search and Browsing
 
   * [libraries.io](https://libraries.io/) — Search and dependency update notifications for 32 different package managers, free for open source
   * [sourcegraph.com](https://sourcegraph.com/) — Java, Go, Python, Node.js, etc., code search/cross-references, free for Open Source
   * [searchcode.com](https://searchcode.com/) — Comprehensive text-based code search, free for Open Source
+
+---
 
 ## CI / CD
 
@@ -155,12 +180,16 @@ Table of Contents
   * [gitlab.com](https://about.gitlab.com/gitlab-ci/) — Create pipelines directly from Git repositories using GitLab's CI service
   * [dependencyci.com](https://dependencyci.com/) — Continuous dependency checking for GitHub repositories, free for open source
 
+---
+
 ## Automated Browser Testing
 
   * [gridlastic.com](https://www.gridlastic.com/) — Selenium Grid testing with free plan up to 4 simultaneous selenium nodes/10 grid starts/4,000 test minutes/month
   * [browserstack.com](https://www.browserstack.com/) — Manual and automated browser testing, free for Open Source
   * [everystep-automation.com](https://www.everystep-automation.com/) — Records and replays all steps made in a web browser and creates scripts,... free with fewer options
   * [Applitools.com](https://applitools.com/) — smart visual validation for web, native mobile and desktop apps. Integrates with almost all automation solutions (like Selenium and Karma) and remote runners (Sauce Labs, Browser Stack). free for open source. A free tier for a single user with limited checkpoints per week.
+
+---
 
 ## Security and PKI
 
@@ -190,11 +219,15 @@ Table of Contents
   * [report-uri.io](https://report-uri.io/) — CSP and HPKP violation reporting
   * [cloudsploit.com](https://cloudsploit.com/) — Amazon Web Services (AWS) security and compliance auditing and monitoring
 
+---
+
 ## Management System
 
   * [bitnami.com](https://bitnami.com/) — Deploy prepared apps on IaaS. Management of 1 AWS micro instance free
   * [visualops.io](http://visualops.io/) — 3,600 instance hours/month free
   * [jamf.com](https://www.jamf.com/) —  Device management for iPads, iPhones and Macs, 3 devices free
+
+---
 
 ## Log Management
 
@@ -205,6 +238,8 @@ Table of Contents
   * [sumologic.com](https://www.sumologic.com/) — Free up to 500 MB/day, 7 days retention
   * [logz.io](http://logz.io/) — Free up to 1 GB/day, 3 days retention
 
+---
+
 ## Translation Management
 
   * [lingohub.com](https://lingohub.com/) — Free up to 3 users, always free for Open Source
@@ -214,6 +249,8 @@ Table of Contents
   * [oneskyapp.com](http://www.oneskyapp.com/) — Limited free edition for up to 5 users, free for Open Source
   * [crowdin.com](https://crowdin.com/) — Unlimited projects, unlimited strings and collaborators for Open Source
   * [instant.cm](https://instant.cm/) — Free for up to 2 languages and 20,000 requests/month
+
+---
 
 ## Monitoring
 
@@ -252,11 +289,15 @@ Table of Contents
   * [dnsspy.io](https://dnsspy.io) — Monitor your DNS and get alerts for changes, RFC-violating DNS configs, ... Free for 1 domain, open source maintainers may apply for a free premium account.
   * [monique.io](https://monique.io) — Create dashboards directly from SQL results, JSON data, API respones, Unix commands' output. Define alarms in Javascript. Free for 25000 submissions per month.
 
+---
+
 ## Crash and Exception Handling
 
   * [rollbar.com](https://rollbar.com/) — Exception and error monitoring, free plan with 5,000 errors/month, unlimited users, 30 days retention
   * [bugsnag.com](https://bugsnag.com/) — Free for up to 2,000 errors/month after the initial trial
   * [sentry.io](https://sentry.io/) — Sentry tracks app exceptions in real-time, has a small free plan. Free, unrestricted use if self-hosted
+
+---
 
 ## Search
 
@@ -265,6 +306,8 @@ Table of Contents
   * [bonsai.io](https://bonsai.io/) — Free 1 GB memory and 1 GB storage
   * [searchly.com](http://www.searchly.com/) — Free 2 indices and 5 MB storage
   * [indexisto.com](https://indexisto.com/) — Site search, free 10 million documents index limit with advertisement block
+
+---
 
 ## Email
 
@@ -298,6 +341,8 @@ Table of Contents
   * [appmail.io](https://appmail.io) — First 10,000 emails free
   * [mail-tester.com](https://www.mail-tester.com) — Test if email's dns/spf/dkim/dmarc settings are correct, 20 free/month
 
+---
+
 ## CDN and Protection
 
   * [cloudflare.com](https://www.cloudflare.com/) — Basic service is free, good for a blog, it also offers a free SSL certificate service
@@ -316,6 +361,8 @@ Table of Contents
   * [speeder.io](https://speeder.io/) — Uses KeyCDN. Automatic image optimization and free CDN boost. Free and does not require any server changes
   * [jare.io](http://www.jare.io) — You should login using your GitHub account and register your domain. Uses AWS CloudFront
   * [codepunker.com](https://www.codepunker.com/tools/cdn) — Uses CacheFly CDN. Free CDN for static assets (CSS and JavaScript files)
+
+---
 
 ## PaaS
 
@@ -338,6 +385,8 @@ Table of Contents
   * [zeit.co/now](https://zeit.co/now) — Managed platform for Node.js deployments, featuring dynamic real-time scaling. Includes 20 free deploys/month limited to 1 GB storage and 1 GB bandwidth for OSS projects (source files are exposed on a public URL)
   * [sandstorm.io](https://sandstorm.io/) — Sandstorm is an open source operating system for personal and private clouds. Free plan offers 200 MB storage and 5 grains free
   * [gearhost.com](https://www.gearhost.com/pricing) — Platform for .NET and PHP apps. 256 MB of RAM for free on a shared server with limited resources
+
+---
 
 ## BaaS
 
@@ -363,6 +412,8 @@ Table of Contents
   * [simperium.com](https://simperium.com/) — Move data everywhere instantly and automatically, multi-platform, unlimited sending and storage of structured data, max. 2,500 users/month
   * [stamplay.com](https://stamplay.com/) — Connect services together with a visual interface. 50,000 API calls, 100 GB data transfer and 1 GB storage for free
 
+---
+
 ## Web Hosting
 
   * [closeheat.com](https://closeheat.com/) — Development Environment in the Cloud for Static Websites with Free Hosting and GitHub integration. 1 free website with custom domain support
@@ -379,6 +430,8 @@ Table of Contents
   * [tilda.cc](https://tilda.cc/) — One site, 50 pages, 50 MB storage, only the main pre-defined blocks among 170+ available, no fonts, no favicon and no custom domain
   * [surge.sh](https://surge.sh/) — Static web publishing for Front-End developers. Unlimited sites with custom domain support
 
+---
+
 ## DNS
 
   * [freedns.afraid.org](https://freedns.afraid.org/) — Free DNS hosting
@@ -390,6 +443,8 @@ Table of Contents
   * [ns1.com](https://ns1.com/) — Data Driven DNS, automatic traffic management, 1 million free queries
   * [zonewatcher.com](https://zonewatcher.com) — Automatic backups and DNS change monitoring. 1 domain free
 
+---
+
 ## IaaS
 
   * [aws.amazon.com](https://aws.amazon.com/free/) — AWS Free Tier, free for 12 months
@@ -400,6 +455,8 @@ Table of Contents
   * [backblaze.com](https://backblaze.com/b2/) — Backblaze B2 cloud storage. Free 10 GB (Amazon S3-like) object storage for unlimited time
   * [trystack.org](http://trystack.org/) — Free Openstack hosting. The environment is resets every 24 hours, suitable for testing only
   * [dply.co](https://dply.co/) — Create a cloud server FREE for 2 hours. Backend host is Digitalocean.
+
+---
 
 ## DBaaS
 
@@ -422,6 +479,8 @@ Table of Contents
    * [spreadsheetdb.io](https://www.spreadsheetdb.io) - Database that can be queried with spreadsheets, 3 spreadsheets and 200 rows
      free
 
+---
+
 ## STUN, WebRTC, Web Socket Servers and Other Routers
 
    * [scaledrone.com](https://www.scaledrone.com/) — Push messaging service. Free for up to 20 simultaneous connections and 100,000 messages/day
@@ -432,6 +491,8 @@ Table of Contents
    * [ngrok.com](https://ngrok.com/) — Expose locally running servers over a tunnel to a public URL
    * [cloudamqp.com](https://www.cloudamqp.com/) — RabbitMQ as a Service. Little Lemur plan: max 1 million messages/month, max 20 concurrent connections, max 100 queues, max 10,000 queued messages, multiple nodes in different AZ's
    * [meetfinch.com](https://meetfinch.com/) — Easily create SSL encrypted URLs that tunnel to your local development machine
+
+---
 
 ## Issue Tracking and Project Management
 
@@ -468,6 +529,8 @@ Table of Contents
    * [ubertesters.com](https://ubertesters.com/) — Test platform, integration and crowdtesters, 2 projects, 5 members
    * [jetbrains.com](https://www.jetbrains.com/youtrack/buy/#edition=incloud) — search based on time tracking, attachments on Agile Board, and many other improvements. 10 users 5 GB free
 
+---
+
 ## Storage and Media Processing
 
    * [aerofs.com](https://aerofs.com/) — P2P file syncing, free for up to 30 users
@@ -490,6 +553,8 @@ Table of Contents
    * [packagecloud.io](https://packagecloud.io/) — Hosted Package Repositories for YUM, APT, RubyGem and PyPI.  Limited free plans, open source plans available via request
    * [image-charts.com](https://image-charts.com/) - Unlimited image chart generation with a watermark
 
+---
+
 ## Design and UI
 
   * [pixlr.com](http://pixlr.com/) — Free online browser editor on the level of commercial ones
@@ -500,6 +565,8 @@ Table of Contents
   * [walkme.com](http://walkme.com/) — Enterprise Class Guidance and Engagement Platform, free plan 3 walk-thrus up to 5 steps/walk
   * [marvelapp.com](https://marvelapp.com/) — Design, prototyping and collaboration, free limited for 3 projects
   * [Zeplin](https://zeplin.io/) — Designer and developer collaboration platform. Show designs, assets and styleguides. Free for 1 project.
+
+---
 
 ## Data Visualization on Maps
 
@@ -512,11 +579,15 @@ Table of Contents
    * [latlon.io](https://latlon.io/) — Geocoding API + school districts, census geography divisons and other address based data. 2,500 free requests/month
    * [mapbox.com](https://mapbox.com/) — Maps, geospatial services and SDKs for displaying map data
 
+---
+
 ## Package Build System
 
    * [build.opensuse.org](https://build.opensuse.org/) — Package build service for multiple distros (SUSE, EL, Fedora, Debian etc.)
    * [copr.fedoraproject.org](https://copr.fedoraproject.org/) — Mock-based RPM build service for Fedora and EL
    * [help.launchpad.net](https://help.launchpad.net/Packaging) — Ubuntu and Debian build service
+
+---
 
 ## IDE and Code Editing
 
@@ -534,6 +605,8 @@ Table of Contents
    * [stackhive.com](http://stackhive.com/) — Cloud based IDE in browser that supports HTML5/CSS3/jQuery/Bootstrap
    * [tadpoledb.com](http://tadpoledb.com/) — IDE in browser Database tool. Support Amazon RDS, Apache Hive, Apache Tajo, CUBRID, MariaDB, MySQL, Oracle, SQLite, MSSQL, PostgreSQL and MongoDB databases
    * [codepen.io](https://codepen.io/) — CodePen is a playground for the front end side of the web
+
+---
 
 ## Analytics, Events and Statistics
 
@@ -556,10 +629,14 @@ Table of Contents
    * [ironSource atom](http://www.ironsrc.com/data-flow-management/) — Atom Data Flow Management is a data pipeline solution, 10 million monthly events free
    * [botan.io](http://botan.io/) — Free analytics for your Telegram bot
 
+---
+
 ## International Mobile Number Verification API and SDK
   * [cognalys.com](https://cognalys.com/) — Freemium mobile number verification through an innovative and reliable method than using SMS gateway. Free 10 tries and 15 verifications/day
   * [numverify.com](https://numverify.com/) — Global phone number validation and lookup JSON API. 250 API requests/month
   * [sumome.com](https://sumome.com/) — Heat map and conversion enhancement tools, free without few advanced features
+
+---
 
 ## Payment / Billing Integration
 
@@ -567,6 +644,8 @@ Table of Contents
   * [taxratesapi.avalara.com](http://taxratesapi.avalara.com/) — Get the right sales tax rates to charge for the close to 10,000 sales tax jurisdictions in the USA. Free REST API. Registration required
   * [currencylayer.com](https://currencylayer.com/) — Reliable Exchange Rates and Currency Conversion for your Business, 1,000 API requests/month free
   * [vatlayer.com](https://vatlayer.com/) — Instant VAT number validation and EU VAT rates API, free 100 API requests/month
+
+---
 
 ## Docker Related
 
@@ -576,10 +655,14 @@ Table of Contents
   * [quay.io](https://quay.io/) — Build and store container images with unlimited free public repositories
   * [canister.io](https://canister.io/) — 20 free private repositories for developers, 30 free private repositories for teams to build and store Docker images
 
+---
+
 ## Vagrant Related
 
   * [atlas.hashicorp.com](https://atlas.hashicorp.com/boxes/search) — HashiCorp's index of boxes
   * [vagrantbox.es](http://vagrantbox.es/) — An alternative public box index
+
+---
 
 ## Miscellaneous
   * [apichangelog.com](https://apichangelog.com/) — Subscribe to be notified each time API Documentation is updated (Facebook, Twitter, Google,...)
@@ -592,6 +675,8 @@ Table of Contents
   * [screenshotmachine.com](https://screenshotmachine.com/) — Capture 100 snapshots/month, png, gif and jpg, including full-length captures, not only home page
   * [readme.io](https://readme.io/) — Beautiful documentations made easy, free for Open Source
   * [formaholic.com](https://formaholic.com) — Simple form endpoint. Perfect for static sites
+
+---
 
 ## APIs, Data and ML
 
@@ -611,6 +696,79 @@ Table of Contents
   * [scrapinghub.com](http://scrapinghub.com) — Data scraping with visual interface and plugins. Free plan includes unlimited scraping on a shared server
   * [context.io](https://context.io) — Create simple email webhooks and code against a free, RESTful, imap API to leverage email data
   * [cloudrail.com](https://cloudrail.com) — API integration solution. Unified interfaces for multiple web APIs, API change management
+
+---
+
+## AI Tools
+
+### Text to Speech
+
+  * [buliai.com](https://buliai.com)
+  * [ElevenLabs](#)
+  * [Murf AI](#)
+  * [Play.ht](#)
+  * [Speechify](#)
+  * [Resemble AI](#)
+  * [Descript](#)
+  * [LOVO AI](#)
+  * [WellSaid Labs](#)
+  * [NaturalReader](#)
+  * [TTSMaker](#)
+  * [Listnr](#)
+  * [Voicemaker](#)
+  * [Narakeet](#)
+  * [Notevibes](#)
+  * [Amazon Polly](#)
+  * [Google Cloud Text-to-Speech](#)
+  * [Microsoft Azure Text to Speech](#)
+  * [IBM Watson Text to Speech](#)
+  * [Coqui](#)
+
+### Text to Video
+
+  * [Runway](#)
+  * [Pika Labs](#)
+  * [Synthesia](#)
+  * [HeyGen](#)
+  * [InVideo AI](#)
+  * [Pictory](#)
+  * [Steve AI](#)
+  * [Lumen5](#)
+  * [Fliki](#)
+  * [Kaiber](#)
+  * [Genmo](#)
+  * [Kling AI](#)
+  * [Luma Dream Machine](#)
+  * [Google Veo](#)
+  * [OpenAI Sora](#)
+  * [Haiper](#)
+  * [PixVerse](#)
+  * [CapCut](#)
+
+### Text to Image
+
+  * [Midjourney](#)
+  * [DALL-E](#)
+  * [Stable Diffusion](#)
+  * [Leonardo AI](#)
+  * [Adobe Firefly](#)
+  * [Ideogram](#)
+  * [Flux](#)
+  * [Google Imagen](#)
+  * [Microsoft Designer](#)
+  * [Canva Magic Media](#)
+  * [Craiyon](#)
+  * [Playground AI](#)
+  * [DreamStudio](#)
+  * [NightCafe](#)
+  * [StarryAI](#)
+  * [Wombo Dream](#)
+  * [DeepAI](#)
+  * [Clipdrop](#)
+  * [Recraft](#)
+  * [Adobe Express](#)
+
+---
 
 ## Other Free Resources
   * [github.com - FOSS for Dev](https://github.com/httpsGithubParty/FOSS-for-Dev) — A hub of free and Open Source software for developers
