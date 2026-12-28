@@ -62,6 +62,7 @@ You can help by sending Pull Requests to add more services. Once I have a good s
       * [Text to Speech](#text-to-speech)
       * [Text to Video](#text-to-video)
       * [Text to Image](#text-to-image)
+   * [Group Buy Services](#group-buy-services)
    * [Other Free Resources](#other-free-resources)
 
 ---
@@ -703,8 +704,9 @@ You can help by sending Pull Requests to add more services. Once I have a good s
 
 ### Text to Speech
 
-  * [buliai.com](https://buliai.com)
+  * [GenVoice](https://genvoic.com/) — AI voice and image generator for text to voice Bangla with 155+ voices in 4+ languages, plus AI image creation and free usage
   * [ElevenLabs](#)
+  * [Buli AI- Text To Speech Bangla](https://buliai.com) — Bangla text-to-speech generator with 160+ Natural Bangla Voices and 31,600+ Premium AI Voices across 89 languages, plus 1,500 free characters, MP3 downloads, and male/female voices for YouTube, audiobooks and e-learning
   * [Murf AI](#)
   * [Play.ht](#)
   * [Speechify](#)
@@ -726,47 +728,64 @@ You can help by sending Pull Requests to add more services. Once I have a good s
 
 ### Text to Video
 
-  * [Runway](#)
-  * [Pika Labs](#)
-  * [Synthesia](#)
-  * [HeyGen](#)
-  * [InVideo AI](#)
-  * [Pictory](#)
-  * [Steve AI](#)
-  * [Lumen5](#)
-  * [Fliki](#)
-  * [Kaiber](#)
-  * [Genmo](#)
-  * [Kling AI](#)
-  * [Luma Dream Machine](#)
-  * [Google Veo](#)
-  * [OpenAI Sora](#)
-  * [Haiper](#)
-  * [PixVerse](#)
-  * [CapCut](#)
+  * [Runway](https://runway.com/) — AI video creation platform for text-to-video, image-to-video and advanced editing with generative models
+  * [Pika Labs](https://pika.art/) — Create short AI videos and animations from text prompts or images with fun effects and styles
+  * [Synthesia](https://www.synthesia.io/) — AI video platform that turns text into professional videos with realistic avatars and voiceovers
+  * [HeyGen](https://www.heygen.com/) — Generate talking-head videos with AI avatars and voice cloning from text in many languages
+  * [InVideo AI](https://invideo.io/) — Turn a simple prompt into a full video with script, voiceover, stock footage and editing
+  * [Pictory](https://pictory.ai/) — Convert text, scripts and long videos into short, shareable videos automatically
+  * [Steve AI](https://www.steve.ai/) — Create animated and live-action videos from text prompts and scripts with AI
+  * [Lumen5](https://lumen5.com/) — Turn blog posts, articles and documents into engaging videos in minutes with AI
+  * [Fliki](https://fliki.ai/) — Convert text to videos with lifelike AI voices across many languages and templates
+  * [Kaiber](https://kaiber.ai/) — AI creative studio for generating music videos, animations and visual art from prompts
+  * [Genmo](https://www.genmo.ai/) — Generate creative AI videos, animations and images from simple text prompts
+  * [Kling AI](https://kling.ai/) — Text-to-video and image-to-video generator known for realistic motion and high-quality output
+  * [Luma Dream Machine](https://lumalabs.ai/app) — Generate realistic videos from text and images with Luma AI's creative video model
+  * [Google Veo](https://deepmind.google/models/veo/) — Google DeepMind's text-to-video model for generating high-quality cinematic videos from prompts
+  * [Hailuo AI](https://hailuoai.video/) — AI video generator from MiniMax for creating realistic videos from text and images
+  * [Haiper](https://haiper.ai/) — AI video generation platform for creating and animating videos from text and images
+  * [PixVerse](https://pixverse.ai/) — Create, animate and remix AI videos from text prompts and images with creative effects
+  * [CapCut](https://www.capcut.com/) — Free all-in-one video editor with AI features for text-to-video, captions and social content
 
 ### Text to Image
 
-  * [Midjourney](#)
-  * [DALL-E](#)
-  * [Stable Diffusion](#)
-  * [Leonardo AI](#)
-  * [Adobe Firefly](#)
-  * [Ideogram](#)
-  * [Flux](#)
-  * [Google Imagen](#)
-  * [Microsoft Designer](#)
-  * [Canva Magic Media](#)
-  * [Craiyon](#)
-  * [Playground AI](#)
-  * [DreamStudio](#)
-  * [NightCafe](#)
-  * [StarryAI](#)
-  * [Wombo Dream](#)
-  * [DeepAI](#)
-  * [Clipdrop](#)
-  * [Recraft](#)
-  * [Adobe Express](#)
+  * [Midjourney](https://www.midjourney.com/) — Generate high-quality artistic images from text prompts with one of the most popular AI image models
+  * [DALL-E](https://openai.com/index/dall-e-3/) — OpenAI's AI image generator that creates detailed images from natural-language descriptions
+  * [Stable Diffusion](https://stability.ai/) — Open AI image generation platform for creating images from text prompts, with free open models
+  * [Leonardo AI](https://leonardo.ai/) — AI image generation and editing platform with fine-tuned models for creators, designers and game artists
+  * [Adobe Firefly](https://www.adobe.com/products/firefly.html) — Adobe's generative AI tool for creating images, text effects and designs from simple prompts
+  * [Ideogram](https://ideogram.ai/) — AI image generator known for accurate text rendering, logos, posters and creative designs
+  * [Flux](https://bfl.ai/) — Advanced text-to-image model family from Black Forest Labs for realistic and artistic images
+  * [Google Imagen](https://deepmind.google/models/imagen/) — Google DeepMind's text-to-image model for photorealistic and creative image generation
+  * [Microsoft Designer](https://designer.microsoft.com/) — AI-powered design tool to generate images, graphics and social posts from text prompts
+  * [Canva AI Image Generator](https://www.canva.com/ai-image-generator/) — Generate images and artwork from text prompts directly inside Canva's design editor
+  * [Craiyon](https://www.craiyon.com/) — Free and easy AI image generator that turns text prompts into images in seconds
+  * [Playground AI](https://playground.com/) — AI image creation platform for generating and editing images from text prompts
+  * [DreamStudio](https://dreamstudio.ai/) — AI image generation studio for creating and editing images with Stable Diffusion models
+  * [NightCafe](https://creator.nightcafe.studio/) — AI art generator with multiple models, styles and community challenges
+  * [StarryAI](https://starryai.com/) — Create AI-generated artwork from text prompts with a simple, mobile-friendly interface
+  * [Wombo Dream](https://dream.ai/) — Generate AI art from text prompts and styles with the Wombo Dream app
+  * [DeepAI](https://deepai.org/) — AI tools for text-to-image generation, image editing, enhancement and more
+  * [Clipdrop](https://clipdrop.co/) — AI-powered image editing toolkit for generation, background removal, upscaling and cleanup
+  * [Recraft](https://www.recraft.ai/) — AI design platform for generating vector art, icons, mockups and images from text prompts
+  * [Adobe Express](https://www.adobe.com/express/) — Free design and content creation tool with AI-powered image generation and editing features
+
+---
+
+## Group Buy Services
+
+  * [Faisalitebtools.com](https://faisalitebtools.com/) — Bangladesh-based group buy service since 2023 offering 60+ premium SEO, AI, design and writing tools at affordable monthly prices, with instant activation, bKash/Nagad payments and 24/7 support
+  * [Flikover](#) — Popular group buy provider offering shared access to premium SEO, design and marketing tools at low monthly prices
+  * [DigitaVision](#) — Group buy SEO and AI tools provider with a large catalog of premium marketing and design tools
+  * [Toolsurf](#) — Group buy SEO tools platform offering 100+ premium tools at discounted monthly rates
+  * [SEO Group Buy](#) — Group buy service for premium SEO and AI tools at budget-friendly prices
+  * [GroupSeoTools](#) — Group buy provider giving affordable access to popular SEO and marketing tools
+  * [ToolCookies](#) — Bangladesh-based group buy service with plans for SEO, content, graphic and AI tools
+  * [SEOToolBD](#) — Bangladesh-based group buy SEO tools provider running since 2018
+  * [BundledSEO](#) — Group buy platform offering SEO, AI and design tools across India, Pakistan and Bangladesh
+  * [BDSEOTOOLS](#) — Local group buy service for premium SEO tools and subscriptions
+  * [SEO BD SHOP](#) — Bangladesh-based shop for group buy SEO and marketing tools
+  * [DigitalGroupTools](#) — Group buy tools provider for SEO and digital marketing software
 
 ---
 
