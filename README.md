@@ -705,26 +705,26 @@ You can help by sending Pull Requests to add more services. Once I have a good s
 ### Text to Speech
 
   * [GenVoice](https://genvoic.com/) — AI voice and image generator for text to voice Bangla with 155+ voices in 4+ languages, plus AI image creation and free usage
-  * [ElevenLabs](#)
+  * [ElevenLabs](#) — AI voice generator with realistic, expressive text-to-speech and voice cloning in many languages
   * [Buli AI- Text To Speech Bangla](https://buliai.com) — Bangla text-to-speech generator with 160+ Natural Bangla Voices and 31,600+ Premium AI Voices across 89 languages, plus 1,500 free characters, MP3 downloads, and male/female voices for YouTube, audiobooks and e-learning
-  * [Murf AI](#)
-  * [Play.ht](#)
-  * [Speechify](#)
-  * [Resemble AI](#)
-  * [Descript](#)
-  * [LOVO AI](#)
-  * [WellSaid Labs](#)
-  * [NaturalReader](#)
-  * [TTSMaker](#)
-  * [Listnr](#)
-  * [Voicemaker](#)
-  * [Narakeet](#)
-  * [Notevibes](#)
-  * [Amazon Polly](#)
-  * [Google Cloud Text-to-Speech](#)
-  * [Microsoft Azure Text to Speech](#)
-  * [IBM Watson Text to Speech](#)
-  * [Coqui](#)
+  * [Murf AI](#) — AI voiceover studio with 120+ voices for presentations, videos and ads
+  * [Play.ht](#) — AI text-to-speech platform with 900+ voices and voice cloning for audio and video content
+  * [Speechify](#) — Text-to-speech app that turns articles, documents and web pages into natural-sounding audio
+  * [Resemble AI](#) — AI voice generator and voice cloning platform for realistic speech and deepfake detection
+  * [Descript](#) — All-in-one audio and video editor with AI text-to-speech voices and transcript-based editing
+  * [LOVO AI](#) — AI voice generator and video editor with lifelike voices and accents for voiceovers
+  * [WellSaid Labs](#) — Studio-quality AI voiceovers for e-learning, marketing and product videos
+  * [NaturalReader](#) — Text-to-speech tool that reads documents, PDFs and web pages aloud with natural voices
+  * [TTSMaker](#) — Free text-to-speech tool with support for many languages and downloadable MP3 audio
+  * [Listnr](#) — AI text-to-speech and voice cloning platform with 1000+ voices for podcasts and videos
+  * [Voicemaker](#) — Free AI text-to-speech converter with custom voice styles and commercial usage options
+  * [Narakeet](#) — Text-to-speech generator for narrating videos, audiobooks and presentations in many languages
+  * [Notevibes](#) — Online text-to-speech tool with natural-sounding voices for videos, podcasts and e-learning
+  * [Amazon Polly](#) — Amazon's cloud text-to-speech service with neural voices across many languages
+  * [Google Cloud Text-to-Speech](#) — Google Cloud's API for converting text into natural-sounding speech with WaveNet voices
+  * [Microsoft Azure Text to Speech](#) — Azure's AI speech service with neural voices and custom voice models for apps
+  * [IBM Watson Text to Speech](#) — IBM's cloud API for converting written text into natural audio in multiple languages
+  * [Coqui](#) — Open-source text-to-speech toolkit and voice cloning project for developers and researchers
 
 ### Text to Video
 
@@ -749,6 +749,7 @@ You can help by sending Pull Requests to add more services. Once I have a good s
 
 ### Text to Image
 
+  * [GenVoice](https://genvoic.com/) — AI image and voice generator that creates stunning images from text prompts, alongside text to voice Bangla with 155+ voices in 4+ languages
   * [Midjourney](https://www.midjourney.com/) — Generate high-quality artistic images from text prompts with one of the most popular AI image models
   * [DALL-E](https://openai.com/index/dall-e-3/) — OpenAI's AI image generator that creates detailed images from natural-language descriptions
   * [Stable Diffusion](https://stability.ai/) — Open AI image generation platform for creating images from text prompts, with free open models
@@ -774,7 +775,7 @@ You can help by sending Pull Requests to add more services. Once I have a good s
 
 ## Group Buy Services
 
-  * [Faisalitebtools.com](https://faisalitebtools.com/) — Bangladesh-based group buy service since 2023 offering 60+ premium SEO, AI, design and writing tools at affordable monthly prices, with instant activation, bKash/Nagad payments and 24/7 support
+  * [Faisaliteb Tools](https://faisalitebtools.com/) — Bangladesh-based group buy service since 2023 offering 60+ premium SEO, AI, design and writing tools at affordable monthly prices, with instant activation, bKash/Nagad payments and 24/7 support
   * [Flikover](#) — Popular group buy provider offering shared access to premium SEO, design and marketing tools at low monthly prices
   * [DigitaVision](#) — Group buy SEO and AI tools provider with a large catalog of premium marketing and design tools
   * [Toolsurf](#) — Group buy SEO tools platform offering 100+ premium tools at discounted monthly rates
